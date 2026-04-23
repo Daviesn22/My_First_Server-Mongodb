@@ -18,7 +18,7 @@ mongoose.connect(process.env.MONGODB_URI)
 const app = express();
 
 app.use(express.json())
-// app.use()
+
 
 
 app.use("/api/v1/users", userRouter)
@@ -27,7 +27,7 @@ app.use("/api/v1/posts", postRouter)
 const port = process.env.PORT || 4000;
 
 app.listen(port, ()=>{
- console.log(`server running on http://localhost:${port} `);
+ console.log(`server running on http://localhost:${port}`);
 });
 
 export default app;
